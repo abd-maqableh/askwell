@@ -1,0 +1,20 @@
+{
+  "AGENTS.md": {
+    "mtime": 1796219123.9757435,
+    "seen": 1796219144.325253,
+    "ast_hash": "33742d0d10e5067e0e1c3de142b55204",
+    "semantic_hash": ""
+  },
+  "docs/plan.md": {
+    "mtime": 1796219007.9348695,
+    "seen": 1796219144.325257,
+    "ast_hash": "eaeba05018dc76626ed5db0990541b5f",
+    "semantic_hash": ""
+  },
+  "docs/project.md": {
+    "mtime": 1796218994.998788,
+    "seen": 1796219144.325259,
+    "ast_hash": "f2dbbd909ae575406864c22f35d235b8",
+    "semantic_hash": ""
+  }
+}
